@@ -79,3 +79,7 @@ The default output directory is gitignored to reduce the risk of publishing priv
 - Additional CSV adapters and timezone normalization
 - Cross-flight trends and anomaly summary
 - Optional data anonymization and larger synthetic datasets
+
+## License
+
+Licensed under the [MIT License](LICENSE).
